@@ -1,0 +1,66 @@
+{
+  "item": {
+    "id": "979821740701",
+    "restype": "watchface",
+    "name": "液态玻璃·GLASS",
+    "description": "灵感源自新一代液态玻璃美学，平顶镜片边缘呈现真实微色散折射。支持长按日期切换五款高定流光色，配超薄电量心率胶囊与低功耗原生息屏。\n按顶部日期区域即可呼出 5 色调色板（冰川极光 / 钛金暮光 / 霞光珊瑚 / 翡翠秘境 / 曜石水银）并自动记忆；其余 93%+ 区域保留系统原生切盘手势。",
+    "preview": [
+      "media/preview_1_5colors_1200x800.webp",
+      "media/preview_2_craft_aod_1200x800.webp",
+      "media/preview_3_brand_aero_1200x800.webp"
+    ],
+    "icon": "media/icon_liquid_glass_512.webp",
+    "cover": "media/cover_liquid_glass_1200x800.webp",
+    "author": [
+      {
+        "name": "infatuation326",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "关于我",
+      "url": "https://aero-studio-a7i.pages.dev/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band10_v1.0.face",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band10_v1.0-xmb10nfc.face",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band10_v1.0-xmb10nfc.face",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band10pro_v1.0.face",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band10_v1.0.face",
+      "versionCode": 0
+    },
+    "xmb9": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band9_v1.0.face",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/liquid_glass_band9pro_v1.0.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
